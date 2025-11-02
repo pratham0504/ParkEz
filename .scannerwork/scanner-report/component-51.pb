@@ -1,0 +1,1 @@
+3 2jsX$hr#Backend/src/utils/emailTemplates.js
